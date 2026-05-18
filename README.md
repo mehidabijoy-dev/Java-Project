@@ -1,7 +1,7 @@
 # Java-Project
 StudentManagementSystem
 
-Features
+Features:
 Add new student details
 View all students
 Search student by ID
@@ -10,7 +10,7 @@ Delete student records
 User-friendly menu-driven interface
 
 
-Technologies Used
+Technologies Used:
 Java
 Object-Oriented Programming (OOP)
 Arrays / ArrayList
